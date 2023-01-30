@@ -1,0 +1,1 @@
+[Videoyu görüntülemek için tıklayınız]( https://drive.google.com/drive/folders/1ASdnBdnY_AWT82pAWxVbZfxohb6oN-rd?usp=sharing)
